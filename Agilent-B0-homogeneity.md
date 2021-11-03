@@ -5,14 +5,16 @@ We have three measurement sources:
 2. Shimming data from when Agilent first installed the magnet, which was measured with a field camera
 3. Data from the Siemens B0 mapping sequence
 
-# Simulation data
+The current status of each of these is summarized below. 
+
+# 1. Simulation data
 
 This is the data from the coil data provided by Agilent.  In general, magnets as designed do not perfectly match magnets as built. Nevertheless, this gives a good indication of the theoretical B0. In particular the higher order harmonics are fairly inherent to the design, and represent an upper limit on the achievable homogeneity.
 
 ![](https://github.com/bwheelz36/Agilent_B0/tree/master/_resources/SimulatedHarmonics.png)
 
 
-# Shimming data 
+# 2. Shimming data from Agilent
 
 This is data taken with a field camera by Agilent.
 
@@ -28,7 +30,7 @@ _Harmonic fit_
 
 ![](https://github.com/bwheelz36/Agilent_B0/tree/master/_resources/5thOrder_3D.png) 
 
-#B0 mapping data
+# 3. B0 mapping data
 
 Although we have taken this data, I have not yet completed an analysis in terms of spherical harmonics. 
 My efforts so far are in the script [AnalyseB0MappingSequence](https://github.com/bwheelz36/Agilent_B0/blob/master/AnalyseB0MappingSequence.m)
