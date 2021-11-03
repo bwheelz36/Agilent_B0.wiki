@@ -23,7 +23,7 @@ _field camera probe positions_
 
 There are 12 points in each direction. I think in principle this means I should be able to do a 6th order fit, but I have only been able to do a 5th order successfully. The 5th order harmonics are below:
 
-![](https://github.com/bwheelz36/Agilent_B0/blob/master/_resources/5thOrder.png)
+![](https://github.com/bwheelz36/Agilent_B0/blob/master/_resources/5thOrderBar.png)
 _Harmonic fit_
 
 ![](https://github.com/bwheelz36/Agilent_B0/blob/master/_resources/5thOrder.png)
